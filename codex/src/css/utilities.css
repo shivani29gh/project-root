@@ -1,0 +1,5 @@
+@layer utilities {
+  .artboard-shadow {
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.3);
+  }
+}
